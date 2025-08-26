@@ -7,5 +7,10 @@ namespace SamplePrj.Controllers
     [ApiController]
     public class MasterController : ControllerBase
     {
+        [HttpGet]
+        public IActionResult Get()
+        {
+            return Ok("MasterController is working!");
+        }
     }
 }
